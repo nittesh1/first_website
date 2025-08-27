@@ -1,0 +1,42 @@
+h1 {
+    color:blueviolet;
+    background-color:azure;
+    text-align: center;
+}
+
+
+div{
+    height:700px;
+    weidth:300px;
+    background-color:rgb(146, 196, 196);
+
+
+}
+h4{
+    background-color: pink;
+    weidth:150px;
+}
+.new{
+    weidth :400px;
+}
+#passing{
+    text-align: center;
+    background-color:pink;
+}
+#add1{
+    width:94%;
+    height:22px;
+}
+#add2{
+    width:94%;
+    height:22px;
+}
+.hi{
+    background-color: green;
+    color:bisque;
+}
+.hi2{
+    background-color: rgb(109, 49, 59);
+    color:azure;
+}
+

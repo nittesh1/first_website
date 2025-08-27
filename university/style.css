@@ -1,0 +1,103 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+#h1{
+    text-align: center;
+    font-weight: 800;
+    font-size: xx-large;
+    letter-spacing: "20px";
+    font-size: medium;
+}
+.navbar{
+    width:100%;
+    height:150px;
+    background-color: aqua;
+    border-width: "7px";
+    border-color: black;
+    border-style: solid;
+    border-radius: 7px;
+    display:inline-block;
+
+
+.logo{
+    
+    display:inline-block;
+    padding-left: 80px;
+    padding-top: 5px;
+    height:90%;
+    weidth:40%
+    display:inline-block;
+    
+}
+.name{
+    display:inline-block;
+    padding-left: 250px;
+    padding bottom :200px;
+   
+
+
+}
+.page{
+    weidth:100%
+    height:20px;
+    border-width: 5px;
+    border-radius:6px;
+     border-color:blue;
+  background-color:pink;
+  
+    
+    
+}
+
+#list{
+    display:inline-block;
+    text-decoration: none;
+}
+#click{
+    text-decoration: none;
+    color:red;
+    background-color:rgb(212, 129, 143);
+    font-weight: bold;
+    padding-left:10px;
+
+    
+}
+#click:hover{
+    background-color: rgb(19, 173, 19);
+    border-radius: 20px;
+
+}
+#id{
+    font-weight: bold;
+    color:rgb(105, 33, 33)
+
+    width:100%;
+   
+}
+#pic{
+    width: 100%;
+    height:200px;
+
+
+}
+#last{
+    text-align: center;
+   font-weight: bold;
+}
+#nick{
+    height:200pxl;
+    width:100%;
+    background-color: rgb(30, 104, 104);
+    font-weight: bold;
+    text-decoration: none;
+}
+#1{
+    text-align: center;
+}
+#2{
+    text-align: center;
+}
+    
+
